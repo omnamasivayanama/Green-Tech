@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Green Tech Global Solutions | Premium IT Services</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <style>
+        /* CSS Variables for Color Theme */
+        :root {
+            --primary-color: #0d3b2e; /* Deep Professional Green */
+            --secondary-color: #2ecc71; /* Vibrant Green */
+            --accent-color: #f1c40f; /* Premium Gold */
+            --text-dark: #333333;
+            --text-light: #ffffff;
+            --bg-light: #f8f9fa;
+        }
+
+        /* General Reset */
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Poppins', sans-serif; scroll-behavior: smooth; }
+        body { background-color: var(--bg-light); color: var(--text-dark); line-height: 1.6; }
+
+        /* Navigation Bar */
+        nav {
+            position: fixed; width: 100%; background: var(--primary-color); padding: 20px 50px;
+            display: flex; justify-content: space-between; align-items: center; z-index: 1000;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+        nav .logo { color: var(--text-light); font-size: 24px; font-weight: 800; letter-spacing: 1px; }
+        nav .logo span { color: var(--secondary-color); }
+        nav ul { list-style: none; display: flex; gap: 30px; }
+        nav ul li a { color: var(--text-light); text-decoration: none; font-weight: 600; transition: 0.3s; }
+        nav ul li a:hover { color: var(--secondary-color); }
+
+        /* Hero Section */
+        .hero {
+            height: 100vh; background: linear-gradient(rgba(13, 59, 46, 0.9), rgba(13, 59, 46, 0.8)), url('https://source.unsplash.com/1600x900/?technology,business') no-repeat center center/cover;
+            display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; color: var(--text-light); padding: 0 20px;
+        }
+        .hero h1 { font-size: 50px; margin-bottom: 20px; font-weight: 800; }
+        .hero p { font-size: 20px; margin-bottom: 40px; max-width: 800px; color: #ddd; }
+        .btn { padding: 15px 30px; background: var(--secondary-color); color: white; text-decoration: none; font-weight: 600; border-radius: 5px; transition: 0.3s; border: none; cursor: pointer; }
+        .btn:hover { background: var(--accent-color); color: var(--text-dark); transform: translateY(-3px); }
+
+        /* Section Formatting */
+        section { padding: 100px 10%; text-align: center; }
+        .section-title { font-size: 36px; color: var(--primary-color); margin-bottom: 10px; font-weight: 800; }
+        .section-subtitle { font-size: 18px; color: #666; margin-bottom: 60px; }
+
+        /* Grid Layouts for Products & Services */
+        .grid-container { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; }
+        
+        /* Premium Cards */
+        .card {
+            background: white; padding: 40px 30px; border-radius: 15px; box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+            transition: all 0.4s ease; position: relative; overflow: hidden; border-bottom: 5px solid transparent;
+        }
+        .card:hover { transform: translateY(-10px); box-shadow: 0 15px 40px rgba(0,0,0,0.1); border-bottom: 5px solid var(--secondary-color); }
+        .card h3 { font-size: 22px; color: var(--primary-color); margin-bottom: 15px; }
+        .card p { color: #555; font-size: 15px; }
+        .card-icon { font-size: 40px; margin-bottom: 20px; }
+
+        /* Contact Section */
+        .contact { background: var(--primary-color); color: white; }
+        .contact .section-title { color: white; }
+        .contact-content { display: flex; justify-content: center; gap: 50px; flex-wrap: wrap; margin-top: 40px; }
+        .contact-box { background: rgba(255,255,255,0.1); padding: 30px; border-radius: 10px; width: 300px; text-align: left; }
+        .contact-box h4 { margin-bottom: 10px; color: var(--accent-color); }
+
+        /* Footer */
+        footer { background: #0a2e24; color: white; text-align: center; padding: 20px; font-size: 14px; }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="logo">Green Tech <span>Global</span></div>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#software">Our Software</a></li>
+            <li><a href="#services">Our Services</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <section id="home" class="hero">
+        <h1>Transform Your Business Digitally</h1>
+        <p>Empowering enterprises with cutting-edge software solutions and premium digital services.</p>
+        <a href="#software" class="btn">Explore Our Products</a>
+    </section>
+
+    <section id="software">
+        <h2 class="section-title">Latest Software Products</h2>
+        <p class="section-subtitle">Premium automation and management systems built for efficiency.</p>
+        
+        <div class="grid-container">
+            <div class="card">
+                <div class="card-icon">💬</div>
+                <h3>WhatsApp CRM</h3>
+                <p>Automate client interactions, bulk messaging, and seamless customer relationship management directly through WhatsApp.</p>
+            </div>
+            <div class="card">
+                <div class="card-icon">👥</div>
+                <h3>HR Management System</h3>
+                <p>Advanced HRMS to manage payroll, attendance, leave tracking, and employee performance effortlessly.</p>
+            </div>
+            <div class="card">
+                <div class="card-icon">🏥</div>
+                <h3>Hospital Management</h3>
+                <p>Complete hospital administration software handling patient records, appointments, billing, and lab data.</p>
+            </div>
+            <div class="card">
+                <div class="card-icon">📦</div>
+                <h3>Inventory & Billing</h3>
+                <p>Smart POS and inventory tracking system to manage stock levels, barcode generation, and GST billing.</p>
+            </div>
+            <div class="card">
+                <div class="card-icon">🏢</div>
+                <h3>Company Management</h3>
+                <p>An all-in-one ERP solution to monitor your entire business operations, projects, and financial flow.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="services" style="background: white;">
+        <h2 class="section-title">Our Premium Services</h2>
+        <p class="section-subtitle">End-to-end digital and creative solutions to scale your brand.</p>
+        
+        <div class="grid-container">
+            <div class="card">
+                <div class="card-icon">📞</div>
+                <h3>Telecalling Management</h3>
+                <p>Streamlined call center setups, lead tracking, and professional tele-support solutions.</p>
+            </div>
+            <div class="card">
+                <div class="card-icon">🚀</div>
+                <h3>Digital Marketing</h3>
+                <p>Data-driven SEO, Social Media Marketing, and targeted ad campaigns to maximize your ROI.</p>
+            </div>
+            <div class="card">
+                <div class="card-icon">🎨</div>
+                <h3>Graphics Design</h3>
+                <p>High-quality, creative visual content, branding, UI/UX, and marketing materials.</p>
+            </div>
+            <div class="card">
+                <div class="card-icon">🎬</div>
+                <h3>Video Editing</h3>
+                <p>Professional video production, promotional videos, and corporate ad editing.</p>
+            </div>
+            <div class="card">
+                <div class="card-icon">✒️</div>
+                <h3>Designing Solutions</h3>
+                <p>Comprehensive architectural, product, and customized concept designing.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <h2 class="section-title">Get In Touch</h2>
+        <p>Let's build something amazing for your business.</p>
+
+        <div class="contact-content">
+            <div class="contact-box">
+                <h4>Office Location</h4>
+                <p>Green Tech Global Solutions<br>Aralvoimozhi</p>
+            </div>
+            <div class="contact-box">
+                <h4>Contact Details</h4>
+                <p>Phone: +91 97894 12044</p>
+            </div>
+            <div class="contact-box">
+                <h4>Business Hours</h4>
+                <p>Monday - Saturday<br>9:00 AM - 6:00 PM</p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Green Tech Global Solutions. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
